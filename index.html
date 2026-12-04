@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Descubre Luna Bistro, un restaurante con platos especiales, ingredientes frescos y una experiencia gastronómica única. Reserva tu mesa.">
+
+    <meta name="theme-color" content="#151515">
+
+    <meta property="og:title"
+          content="LUNA BISTRO | Restaurante">
+
+    <meta property="og:description"
+          content="Disfruta de una experiencia gastronómica única en Luna Bistro. Conoce nuestro menú y solicita tu reserva.">
+
+    <meta property="og:type" content="website">
+
+    <title>LUNA BISTRO | Restaurante y Reservas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/main.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>LUNA BISTRO</h1>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Una experiencia gastronómica única</h2>
+            <p>Descubre sabores que enamoran.</p>
+            <a href="#menu">Descubrir nuestro menú</a>
+        </section>
+
+
+<section id="menu">
+
+    <h2>Nuestros platos especiales</h2>
+
+    <p class="menu-description">
+        Descubre una selección de nuestros mejores sabores.
+    </p>
+
+    <div class="menu-container">
+
+        <article class="menu-card">
+
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d"
+                 alt="Carne a la parrilla">
+
+            <div class="menu-info">
+
+                <h3>Filete a la parrilla</h3>
+
+                <p>
+                    Jugoso filete acompañado de vegetales
+                    frescos y nuestra salsa especial.
+                </p>
+
+                <span>$18.00</span>
+
+            </div>
+
+        </article>
+
+        <article class="menu-card">
+
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601"
+                 alt="Pasta italiana">
+
+            <div class="menu-info">
+
+                <h3>Pasta italiana</h3>
+
+                <p>
+                    Pasta artesanal preparada con
+                    ingredientes frescos y salsa cremosa.
+                </p>
+
+                <span>$14.00</span>
+
+            </div>
+
+        </article>
+
+        <article class="menu-card">
+
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307"
+                 alt="Postre de chocolate">
+
+            <div class="menu-info">
+
+                <h3>Postre especial</h3>
+
+                <p>
+                    Delicioso postre de chocolate
+                    elaborado por nuestros chefs.
+                </p>
+
+                <span>$9.00</span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+        
+
+        
+<section id="nosotros">
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+                alt="Interior elegante de Luna Bistro">
+        </div>
+
+        <div class="about-content">
+
+            <span class="about-subtitle">NUESTRA HISTORIA</span>
+
+            <h2>Pasión por la buena gastronomía</h2>
+
+            <p>
+                En Luna Bistro creemos que cada comida
+                debe convertirse en una experiencia especial.
+
+                Combinamos ingredientes frescos, técnicas
+                culinarias y atención personalizada para
+                ofrecer momentos inolvidables.
+            </p>
+
+            <p>
+                Nuestro compromiso es brindar calidad,
+                sabor y un ambiente acogedor para
+                todos nuestros visitantes.
+            </p>
+
+            <a href="#contacto" class="about-button">
+                Conócenos más
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="experiencia">
+
+    <h2>¿Por qué elegir Luna Bistro?</h2>
+
+    <p class="experience-description">
+        Cuidamos cada detalle para ofrecerte una experiencia única.
+    </p>
+
+    <div class="experience-container">
+
+        <article class="experience-card">
+            <div class="experience-icon">✦</div>
+            <h3>Ingredientes frescos</h3>
+            <p>
+                Seleccionamos ingredientes de calidad
+                para cada preparación.
+            </p>
+        </article>
+
+        <article class="experience-card">
+            <div class="experience-icon">♨</div>
+            <h3>Chefs especializados</h3>
+            <p>
+                Nuestro equipo trabaja con pasión
+                y dedicación.
+            </p>
+        </article>
+
+        <article class="experience-card">
+            <div class="experience-icon">♡</div>
+            <h3>Atención especial</h3>
+            <p>
+                Queremos que cada visita
+                sea una experiencia memorable.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="contacto">
+
+    <span class="contact-subtitle">ESTAMOS PARA ATENDERTE</span>
+
+    <h2>Reserva tu experiencia</h2>
+
+    <p class="contact-description">
+        Completa tus datos y solicita una reserva.
+        Será un placer recibirte.
+    </p>
+
+    <div class="contact-container">
+
+        <form id="reservation-form">
+
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre"
+                       placeholder="Escribe tu nombre" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email"
+                       placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="personas">Número de personas</label>
+                <select id="personas" required>
+                    <option value="">Selecciona</option>
+                    <option value="1">1 persona</option>
+                    <option value="2">2 personas</option>
+                    <option value="3">3 personas</option>
+                    <option value="4">4 personas</option>
+                    <option value="5">5 personas</option>
+                    <option value="6">6 personas</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="fecha">Fecha de reserva</label>
+                <input type="date" id="fecha" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje adicional</label>
+                <textarea id="mensaje" rows="4"
+                          placeholder="¿Alguna solicitud especial?"></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">
+                Solicitar reserva
+            </button>
+
+            <p id="form-message" aria-live="polite"></p>
+
+        </form>
+
+        <div class="contact-information">
+
+            <h3>Información del restaurante</h3>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h4>Ubicación</h4>
+                    <p>Av. Principal 123, Ciudad</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>🕒</span>
+                <div>
+                    <h4>Horario</h4>
+                    <p>Lunes a domingo</p>
+                    <p>12:00 PM - 11:00 PM</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📞</span>
+                <div>
+                    <h4>Teléfono</h4>
+                    <p>+51 999 999 999</p>
+                </div>
+            </div>
+
+            <a href="https://wa.me/51999999999"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="whatsapp-button">
+                Contactar por WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 LUNA BISTRO. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
