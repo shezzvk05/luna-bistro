@@ -3,6 +3,10 @@
 
 Página web de presentación para un restaurante, desarrollada como proyecto de aprendizaje y práctica de desarrollo web.
 
+## 📸 Vista previa
+
+![Página principal de LUNA BISTRO](assets/vista-principal.png)
+
 ## Demo
 
 https://shezzvk05.github.io/luna-bistro/
